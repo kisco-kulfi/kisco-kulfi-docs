@@ -1,0 +1,9 @@
+# Default owners for everything in the repository (configs, workflows, root docs)
+* @kisco-kulfi/docs-lead
+
+# General documentation folders reviewed by docs lead
+/docs/ @kisco-kulfi/docs-lead
+
+# Technical or API documentation requiring SME review in addition to docs lead
+/docs/api/ @kisco-kulfi/docs-lead @kisco-kulfi/smereviewer
+/docs/architecture/ @kisco-kulfi/docs-lead @kisco-kulfi/smereviewer
