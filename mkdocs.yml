@@ -3,3 +3,5 @@ theme:
   name: material
 nav:
   - Home: index.md
+  - API:
+    - Test Endpoint: api/test-endpoint.md
