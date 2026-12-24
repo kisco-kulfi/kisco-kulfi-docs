@@ -1,15 +1,14 @@
-# Project Status Overview
+# Project status overview
+This is a standard paragraph with **bold text**, *italic terms*, and an `inline_code()` snippet.
 
-This is a standard paragraph with **bold text**, *italicized terms*, and an `inline_code()` snippet.
-
-## Key Tasks
+## Key tasks
 - [x] Configure the repository structure
 - [ ] Validate build pipelines against the staging environment
 - [ ] Review [Markdown syntax guidelines](https://www.markdownguide.org/basic-syntax/)
 
 > **Note:** Ensure all relative links resolve properly before merging into the main branch.
 
-### Sample Configuration
+### Sample configuration
 
 ```yaml
 version: 1.2
